@@ -1,5 +1,7 @@
 # 什么是 PATH 环境变量？如何设置？
 
+> 如何你还不了解什么是终端，可以先阅读 [另一篇 Wiki 文档](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/%E7%BB%88%E7%AB%AF%E4%B8%8E%E5%B7%A5%E4%BD%9C%E8%B7%AF%E5%BE%84)。
+
 在安装 Typst、Python 或其他工具时，你可能会遇到这样的提示：“将可执行文件所在的文件夹添加到 PATH 中 / Add to PATH”。如果跳过这一步，或是没有将程序的路径放入 PATH 环境变量中，当你尝试在终端中运行 `typst` 时便会产生这样的报错：  
 ```
 The term 'typst' is not recognized as a name of a cmdlet, function, script file, or executable program.
