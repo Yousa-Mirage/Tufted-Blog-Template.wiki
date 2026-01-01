@@ -7,4 +7,5 @@
 
 目前的页面有：
 
+- [什么是终端？](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/%E7%BB%88%E7%AB%AF%E5%85%A5%E9%97%A8)
 - [什么是 PATH 环境变量？如何设置？](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/PATH-%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
