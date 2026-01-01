@@ -58,7 +58,7 @@ git config --global user.email "<your.email@example.com>"
 git clone https://github.com/你的用户名/你的用户名.github.io.git
 ```
 
-*运行后，你的电脑上会多出一个文件夹，这就是你的“本地仓库”。*
+*运行后，你的目标路径中会多出一个文件夹，这就是你的“本地仓库”。*
 
 ### 🟡 阶段二：日常循环
 
