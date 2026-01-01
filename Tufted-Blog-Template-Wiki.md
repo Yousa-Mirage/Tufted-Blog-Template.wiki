@@ -1,5 +1,3 @@
-# Tufted Blog Template Wiki
-
 欢迎来到 Tufted-Blog-Template Wiki 页！
 
 本页面为萌新可能遇到的一些问题提供了参考信息，如果阅读后仍然不能解决，你可以：
