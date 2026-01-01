@@ -10,7 +10,7 @@
 - [什么是终端？什么是工作路径？](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/%E7%BB%88%E7%AB%AF%E5%85%A5%E9%97%A8)
 - [什么是 PATH 环境变量？如何设置？](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/PATH-%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
 - [如何使用 GitHub Pages 免费部署你的网站？](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/GitHub-Pages-%E9%83%A8%E7%BD%B2%E7%BD%91%E7%AB%99)
-- [Typst 快速入门资料](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/Typst-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
+- [Typst 快速入门资料](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/Typst-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8%E8%B5%84%E6%96%99)
 - TODO：Git 帮助
 
 ## 常见问题
@@ -34,7 +34,7 @@
 - **Q: 为什么某个功能在网页上的显示异常？**
   - 如果你认为该异常是模板本身的原因，请提交 [Issue](https://github.com/Yousa-Mirage/Tufted-Blog-Template/issues) 反馈。
 - **Q: Typst 中如何添加图片/表格/引用/.../实现某个功能/设置某个样式？**
-  - 关于 Typst 的使用问题，请查阅 [Typst 文档](https://typst-doc-cn.github.io/docs/)、[Wiki 文档](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/Typst-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)、项目自带的“Typst 功能速览与样例”文档以及列出的其他资料，或询问 AI (Gemini 3 和 Claude 4.5 对 Typst 相对友好)。如果无法解决，可以在 [Discussions](https://github.com/Yousa-Mirage/Tufted-Blog-Template/discussions) 中提问讨论。
+  - 关于 Typst 的使用问题，请查阅 [Typst 文档](https://typst-doc-cn.github.io/docs/)、[Wiki 文档](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/Typst-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8%E8%B5%84%E6%96%99)、项目自带的“Typst 功能速览与样例”文档以及列出的其他资料，或询问 AI (Gemini 3 和 Claude 4.5 对 Typst 相对友好)。如果无法解决，可以在 [Discussions](https://github.com/Yousa-Mirage/Tufted-Blog-Template/discussions) 中提问讨论。
 - **Q: 如何删除示例内容？**
   - 删除 `content/` 下不需要的路径和 `.typ` 文件。
 - **Q: 为什么图片在本地能显示，部署到 GitHub 上就挂了？**
