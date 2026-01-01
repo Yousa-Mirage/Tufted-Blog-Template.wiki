@@ -1,6 +1,6 @@
 欢迎来到 Tufted-Blog-Template Wiki 页！
 
-本页面为萌新可能遇到的一些问题提供了参考信息，如果阅读后仍然不能解决，你可以：
+本页面可能遇到的一些困难和问题提供了帮助参考，如果阅读后仍然不能解决，你可以：
 - 向 AI 详细描述你遇到的问题，包括你正在干什么、你在哪一步遇到困难等等
 - 如果是和模板本身有关的问题，欢迎在 [Issue](https://github.com/Yousa-Mirage/Tufted-Blog-Template/issues) 中查找或提问
 - 如果是和模板本身无关的问题，欢迎在 [Discussions](https://github.com/Yousa-Mirage/Tufted-Blog-Template/discussions) 中发言、提问、讨论
