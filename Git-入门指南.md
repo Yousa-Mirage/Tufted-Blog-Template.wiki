@@ -46,7 +46,7 @@ git config --global user.name "<Your Name>"
 git config --global user.email "<your.email@example.com>"
 ```
 
-## 4. 日常操作流程
+## 3. 日常操作流程
 
 在使用本模板写博客时，你的工作流程由 **“初始化”** 和 **“日常循环”** 两部分组成。
 
@@ -104,7 +104,7 @@ git push
 
 由于我连接到了 GitHub 远程仓库，在我本地提交之后，本地的提交记录就比远程仓库超前一个提交。此时可以点击“同步更改”，将这次提交记录推送到 GitHub，从而实现本地和远程的同步。对于本模板来说，当你运行 Push 推送更改时，不但将你的修改内容上传到了 GitHub，而且还会触发 GitHub Actions 工作流，自动重新构建、部署你最新的网站。
 
-## 5. 常见问题
+## 4. 常见问题
 
 ### ❓ 场景 1：我在公司电脑改了代码，回家电脑怎么同步？
 
@@ -124,7 +124,7 @@ git pull
 
 ---
 
-## 6. 其他学习资源
+## 5. 其他学习资源
 
 * **[廖雪峰 Git 教程](https://liaoxuefeng.com/books/git/introduction/index.html)**
 * **[Learn Git Branching](https://learngitbranching.js.org/?locale=zh_CN)**：一个非常棒的网页互动游戏，通过可视化动画教你 Git 命令。
