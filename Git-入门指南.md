@@ -1,6 +1,6 @@
 # 什么是 Git？Git 怎么用？
 
-如果你想搭建个人博客或参与开源项目，Git 是你必须掌握的工具。不过放心，对于普通用户来说，你只需要学会最基础的 **“保存”** 和 **“同步”** 操作即可。
+如果你想搭建个人博客或参与开源项目，Git 是你必须掌握的工具。不过放心，对于普通用户来说，你只需要学会最基础的 **“提交 Commit”（即保存存档）** 和 **“推送 Push”（即上传到 GitHub）** 操作即可。
 
 除阅读本页面外，本人推荐学习 **[给傻子的Git教程](https://www.bilibili.com/video/BV1Hkr7YYEh8)**，该视频在 VS Code 中讲解 Git，没有太多可怕的命令行操作，并且一并讲解了与 GitHub 的协作。
 
@@ -58,11 +58,13 @@ git config --global user.email "<your.email@example.com>"
 git clone https://github.com/你的用户名/你的用户名.github.io.git
 ```
 
-*运行后，你的目标路径中会多出一个文件夹，这就是你的“本地仓库”。*
+*运行后，你的目标路径中会多出一个文件夹，这就是你的“本地仓库”。*同时，由于你是从 GitHub clone 的仓库内容，还会默认将你的 GitHub 仓库添加为远程仓库。也就是说，你的本地文件夹和 GitHub 的仓库默认链接在一起了，你可以用 `git push` 命令将你本地仓库保存到修改记录上传到 GitHub。
 
 ### 🟡 阶段二：日常循环
 
-每当你写完文章或修改了代码，想要发布时，请依次执行：
+**！！！注意：实际工作中推荐使用下面提到的 VS Code 中的 Git 功能，可视化界面，更加友好、方便、清晰。**
+
+每当你写完文章或修改了代码，想要发布时，请在终端中依次执行：
 
 **第 1 步：添加到暂存区 (Add)**
 告诉 Git：我修改了这些文件，请准备打包。
@@ -83,6 +85,29 @@ git commit -m "这里写你的备注，比如：新增了一篇博客"
 git push
 ```
 
+如果你是第一次使用 Git，可能会需要你提供用户名和密码，如图所示：
+<img width="500" height="70" alt="image" src="https://github.com/user-attachments/assets/003f8473-f3a4-4ee6-87ae-b66b982dd4ba" />
+
+此时，输入你的 GitHub 用户名和密码，即可上传成功。
+
+**注意：此处要填写的密码不是你的 GitHub 登录密码，而是需要你去申请一个 Token，操作流程如下。** 因此更推荐使用下面在 VS Code 中使用。
+
+<details>
+<summary>申请 Token 流程</summary>
+
+1. 点击 GitHub 右上角的头像，点击 `Settings`
+2. 左侧的导航栏最下方，点击 `Developer settings`
+3. 点击左侧的 `Personal access tokens`，然后点击 `Tokens (classic)`
+4. 点击 `Generate new token (classic)`
+5. 在 `Note` 中填写该 Token 的用处，例如“git 同步”
+6. `Expiration` 中选择 `No expiration`，防止 Token 过期，避免麻烦
+7. 下方的 `Select scopes`中，选择 `repo` 即可，然后点击 `Generate Token`
+8. **立刻复制生成的 Token，离开页面后无法再找到该 Token。**
+9. 粘贴到 `Password for ... :` 之后（不会显示内容），确认，就可以正常推送
+10. 你可能需要配置一个 Git Credential Manager 才能将用户名和 Token 密码保存在本地，具体操作可自行搜索或询问 AI。
+
+</details>
+
 你可以这样理解 Git 的工作流：
 
 | 区域 | 状态 | 说明 | 对应命令 |
@@ -92,9 +117,9 @@ git push
 | **本地仓库** | 已提交 (Committed)| 已经生成版本号的永久记录（在你电脑上）。 | `git commit` |
 | **远程仓库** | 已推送 (Pushed) | GitHub 服务器上的记录（别人能看到的）。 | `git push` |
 
-### VS Code 示例展示
+### **（推荐）** 在 VS Code 中使用 Git
 
-如果你使用 VS Code 或类似的编辑器，你可以在左侧的“源代码管理”中找到 Git 面板，你可以看到当前修改的文件、曾经的提交记录等，也可以在这里可视化地完成暂存并提交、推送等操作。
+如果你使用 VS Code 或类似的编辑器，你可以在左侧的“源代码管理”中找到 Git 面板，你可以看到当前修改的文件、曾经的提交记录等，也可以在这里可视化地完成暂存并提交、推送等操作。**首先，你需要在 VS Code 中登录你的 GitHub 账号。**
 
 <img width="446" height="264" alt="图片" src="https://github.com/user-attachments/assets/0828e4ed-b7dc-4301-aeaa-d85d44c39f0b" />
 
@@ -102,7 +127,14 @@ git push
 
 <img width="450" height="241" alt="图片" src="https://github.com/user-attachments/assets/55196d1d-b9e5-4c2d-812c-5255cbfa5370" />
 
-由于我连接到了 GitHub 远程仓库，在我本地提交之后，本地的提交记录就比远程仓库超前一个提交。此时可以点击“同步更改”，将这次提交记录推送到 GitHub，从而实现本地和远程的同步。对于本模板来说，当你运行 Push 推送更改时，不但将你的修改内容上传到了 GitHub，而且还会触发 GitHub Actions 工作流，自动重新构建、部署你最新的网站。
+由于在运行 `git clone` 命令时自动连接到了 GitHub 远程仓库，在我本地提交之后，本地的提交记录就比远程仓库超前一个提交。此时可以点击“同步更改”，将这次提交记录推送到 GitHub，从而实现本地和远程的同步。对于本模板来说，当你推送更改到 GitHub 时，不但将你的修改内容上传到了 GitHub，而且还会触发 GitHub Actions 工作流，自动重新构建、部署你最新的网站。
+
+如果是第一次提交，VS Code 会弹出窗口让你登录 GitHub 账号：
+
+<img width="264" height="92" alt="image" src="https://github.com/user-attachments/assets/be08729d-53de-48ff-880e-c29b47ef2f7b" />
+
+此时点击你的 GitHub 账号登录即可，无需再手动配置用户名和 Token。
+
 
 ## 4. 常见问题
 
