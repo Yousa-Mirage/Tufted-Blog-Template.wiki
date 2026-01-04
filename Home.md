@@ -23,6 +23,8 @@
   - 需要将修改后的文本重新 git push 到 GitHub，才会触发自动构建和部署。
 - **Q: 为什么我推送后网站没有更新？**
   - 虽然 Typst 编译很快，但整个工作流仍然需要大约半分钟的时间。如果等待后仍没有更新，尝试 `Ctrl + F5` 强制刷新页面，或检查 GitHub Actions 是否出错。
+- **Q: 为什么我的网站首页显示的是 README.md 的内容？**
+  - 按照 [Wiki 页](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/GitHub-Pages-%E9%83%A8%E7%BD%B2%E7%BD%91%E7%AB%99) 的说明，将 GitHub Pages 的源指定为 GitHub Actions，然后重新部署。
 - **Q: GitHub Actions 构建失败怎么办？**
   - 通常意味着你的 `.typ` 文件中存在错误，导致编译器在云端运行失败。点击失败任务查看详细日志（Log），通常会指出是哪个文件的哪一行出错了。请务必先在本地运行 `uv run build.py build` 或 `make build` 确保无误后再推送到远程。
 - **Q: 我想提供 PDF 或 xx 文件供读者下载，应该放在哪里？**
