@@ -65,6 +65,8 @@
 - **[Typst 中文文档](https://typst-doc-cn.github.io/docs/)** - 中文参考文档
 - **[Typst 官方文档](https://typst.app/docs/)** - 官方英文文档（最新、最全）
 - **[Typst Universe](https://typst.app/universe/)** - 第三方包和模板市场
+- **推荐 AI：**Gemini 3.0 Pro，Claude Sonnet/Opus 4.5，[Typst DeepWiki](https://deepwiki.com/typst/typst)
+  - DeepWiki 中的 AI 读取了 Typst 源代码，通常结果准确
 
 ## 在本项目中使用 Typst
 
